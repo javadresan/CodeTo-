@@ -1,0 +1,6 @@
+{
+  "name": "کدتو (CodeTo)",
+  "description": "اپلیکیشن آموزش کامل و تعاملی پایتون به زبان فارسی با ربات کُدی، تمرین کدنویسی آفلاین، آزمون‌ها و گیمیفیکیشن.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
